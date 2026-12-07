@@ -7,8 +7,11 @@ Keep this file short, current and true. If something here is wrong, fix it in th
 
 GridPulse is a **protocol-agnostic Field Operations Platform** for distributed water, power and rail grids.
 
-Status: **pre-code**. No stack has been chosen yet. Record that decision (and every other decision that is
-expensive to reverse) as an ADR in [`docs/adr/`](docs/adr/) before writing code that depends on it.
+Status: **pre-code**. A stack is recorded in ADRs 0002–0009 but is **provisional** until it is revisited in the
+create-app journey ([`docs/CREATE-APP-PLAN.md`](docs/CREATE-APP-PLAN.md)). v1 scope (power distribution:
+outage & fault management + asset health, no actuation) is in [`docs/PRODUCT.md`](docs/PRODUCT.md). Record
+every decision that is expensive to reverse as an ADR in [`docs/adr/`](docs/adr/) before writing code that
+depends on it.
 
 ### Guiding principles
 
@@ -43,6 +46,9 @@ AGENTS.md            # this file (canonical agent instructions)
 CLAUDE.md            # Claude Code entry point; imports AGENTS.md
 .claude/settings.json# shared Claude Code permissions (personal overrides: .claude/settings.local.json, gitignored)
 docs/
+  CREATE-APP-PLAN.md # create-app journey tracker (phase status, key decisions, next actions)
+  PRODUCT.md         # vision, MVP definition, outcome roadmap
+  EXPERIMENTS.md     # validation experiments and accepted risks
   adr/               # Architecture Decision Records (NNNN-title.md)
 .github/             # PR and issue templates
 ```
